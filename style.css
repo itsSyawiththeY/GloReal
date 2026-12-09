@@ -42,3 +42,24 @@ button{cursor:pointer}
 .lb .prev{left:16px}.lb .next{right:16px}
 @media(max-width:560px){.logo span{display:none}}
 :root{--f-display:'Bricolage Grotesque',system-ui,sans-serif;--f-body:'Instrument Sans',system-ui,sans-serif}
+/* v3: accordion + tools */
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:22px 0 6px}
+.tools .sub{margin:0 auto 0 0}
+select.btn{appearance:auto;padding-right:10px}
+.product{padding:0;margin-top:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden;transition:border-color .15s}
+.product.open{border-color:color-mix(in srgb,var(--ink) 35%,var(--line))}
+.ph{display:flex;align-items:center;gap:14px;width:100%;padding:12px 16px;background:none;border:0;text-align:left}
+.ph:hover{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+.cov{width:58px;height:58px;border-radius:10px;object-fit:cover;background:var(--line);flex:none;display:grid;place-items:center;font-size:22px}
+.pn{display:block;font-family:var(--f-display);font-weight:800;font-size:clamp(20px,3.6vw,28px);letter-spacing:-.025em;line-height:1.1}
+.ph .sub{display:block;margin-top:2px}
+.chev{margin-left:auto;width:22px;height:22px;flex:none;color:var(--mute);transition:transform .2s}
+.open .chev{transform:rotate(180deg)}
+.pb{padding:6px 16px 18px;border-top:1px solid var(--line)}
+.pb .chips{margin-top:14px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line)}
+.btn.sm{padding:6px 13px;font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .2s;z-index:30}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.lbbar{display:flex;gap:8px}
+.lb .pill{position:static;top:auto;width:auto;height:auto;padding:8px 16px;font-size:14px}
